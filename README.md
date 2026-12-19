@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/go-%E2%89%A51.26-00ADD8?logo=go&logoColor=white" alt="Go 1.26+">
   <img src="https://img.shields.io/badge/mods-none-lightgrey" alt="no mods">
   <img src="https://img.shields.io/badge/platform-Windows-0078D4?logo=windows&logoColor=white" alt="Windows">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow" alt="MIT license"></a>
 </p>
 
 ---
@@ -230,6 +231,11 @@ blocked raw packets) unless you mean to change what the project is.
 ## Community
 
 Questions, bug reports and show-and-tell all go to the [Discord](https://discord.gg/rNKWYb2V7v).
+
+## License
+
+Lodestar is released under the [MIT License](LICENSE). The license covers the code and the docs. The logo is
+based on a Minecraft texture and is not covered by it.
 
 ## Disclaimer
 
