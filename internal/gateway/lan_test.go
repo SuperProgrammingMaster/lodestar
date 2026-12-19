@@ -14,7 +14,7 @@ import (
 	"github.com/sandertv/gophertunnel/minecraft/protocol/login"
 	"github.com/sandertv/gophertunnel/minecraft/protocol/packet"
 
-	"lodestar/internal/bdsnet"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bdsnet"
 )
 
 func TestIsLANAddr(t *testing.T) {

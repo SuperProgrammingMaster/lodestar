@@ -225,7 +225,7 @@ go build -o lodestar.exe ./cmd/lodestar
 go test ./internal/...
 ```
 
-The Go module is `lodestar`. Do not weaken the bot's fairness checks (reach, line of sight, break times,
+The Go module is `github.com/SuperProgrammingMaster/lodestar`. Do not weaken the bot's fairness checks (reach, line of sight, break times,
 blocked raw packets) unless you mean to change what the project is.
 
 ## Community

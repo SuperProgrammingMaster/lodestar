@@ -8,7 +8,7 @@ import (
 	"github.com/df-mc/dragonfly/server/world"
 	"github.com/go-gl/mathgl/mgl64"
 
-	"lodestar/internal/terrain"
+	"github.com/SuperProgrammingMaster/lodestar/internal/terrain"
 )
 
 func testFlatBot(t *testing.T) *Bot {

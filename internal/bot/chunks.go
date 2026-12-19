@@ -7,7 +7,7 @@ import (
 	"github.com/sandertv/gophertunnel/minecraft/protocol"
 	"github.com/sandertv/gophertunnel/minecraft/protocol/packet"
 
-	"lodestar/internal/terrain"
+	"github.com/SuperProgrammingMaster/lodestar/internal/terrain"
 )
 
 // subRange is the sub-chunk range of a dimension: overworld blocks -64..319 = sub-chunks -4..19,

@@ -12,10 +12,10 @@
 package bot
 
 import (
-	"lodestar/internal/bdsnet"
 	"context"
 	"encoding/json"
 	"fmt"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bdsnet"
 	"log/slog"
 	"math"
 	"os"
@@ -32,8 +32,8 @@ import (
 	"github.com/sandertv/gophertunnel/minecraft/protocol/login"
 	"github.com/sandertv/gophertunnel/minecraft/protocol/packet"
 
-	"lodestar/internal/physics"
-	"lodestar/internal/terrain"
+	"github.com/SuperProgrammingMaster/lodestar/internal/physics"
+	"github.com/SuperProgrammingMaster/lodestar/internal/terrain"
 )
 
 // Event kinds recorded in the log.

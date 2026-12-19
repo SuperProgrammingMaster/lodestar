@@ -15,7 +15,7 @@ import (
 
 	"github.com/google/uuid"
 
-	"lodestar/internal/bot"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bot"
 )
 
 // Goal is a shared task item in the multi-bot Goal Queue & Blackboard.

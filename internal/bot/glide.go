@@ -11,7 +11,7 @@ import (
 	"github.com/go-gl/mathgl/mgl64"
 	"github.com/sandertv/gophertunnel/minecraft/protocol/packet"
 
-	"lodestar/internal/physics"
+	"github.com/SuperProgrammingMaster/lodestar/internal/physics"
 )
 
 // Elytra gliding. The bot opens the elytra (StartGliding) while falling, predicts the flight with the

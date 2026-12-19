@@ -18,7 +18,7 @@ import (
 	"github.com/go-gl/mathgl/mgl32"
 	"github.com/google/uuid"
 
-	"lodestar/internal/bot"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bot"
 )
 
 // Scripts let the agent hand the bot a small JavaScript program that combines the primitives at tick speed:
@@ -43,13 +43,13 @@ type scriptRun struct {
 	Name    string // library name, "" for inline code
 	Started time.Time
 
-	mu      sync.Mutex
-	ended   time.Time
-	status  string // running, done, failed, stopped, timeout
-	result  any
-	errText string
-	logs    []string
-	dropped int // log lines dropped from the front
+	mu        sync.Mutex
+	ended     time.Time
+	status    string // running, done, failed, stopped, timeout
+	result    any
+	errText   string
+	logs      []string
+	dropped   int // log lines dropped from the front
 	actions   int
 	current   string // action running now
 	verified  *bool

@@ -12,7 +12,7 @@ import (
 
 	"github.com/go-gl/mathgl/mgl32"
 
-	"lodestar/internal/bot"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bot"
 )
 
 // Reflexes are standing behaviours that run at bot speed, between and (when urgent) instead of the

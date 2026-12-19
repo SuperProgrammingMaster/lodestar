@@ -16,7 +16,7 @@ import (
 	"github.com/df-mc/dragonfly/server/block/cube"
 	"github.com/go-gl/mathgl/mgl32"
 
-	"lodestar/internal/bot"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bot"
 )
 
 // ContainerRecord remembers the contents of a container (chest, barrel, shulker, etc.)
@@ -581,29 +581,29 @@ func (s *Server) readDigest(ctx context.Context, b *bot.Bot, e *entry, p params)
 
 	out := map[string]any{
 		"bot": map[string]any{
-			"name":     e.name,
-			"pos":      [3]int{int(math.Floor(float64(me[0]))), int(math.Floor(float64(me[1]))), int(math.Floor(float64(me[2])))},
-			"dim":      st.Dimension,
-			"hp":       st.Health,
-			"food":     st.Food,
-			"air":      st.Air,
-			"night":    st.IsNight,
-			"time":     st.TimeOfDay,
-			"held":     bot.ShortName(b.HeldName()),
-			"action":   act,
-			"act_by":   actBy,
-			"script":   scriptID,
+			"name":      e.name,
+			"pos":       [3]int{int(math.Floor(float64(me[0]))), int(math.Floor(float64(me[1]))), int(math.Floor(float64(me[2])))},
+			"dim":       st.Dimension,
+			"hp":        st.Health,
+			"food":      st.Food,
+			"air":       st.Air,
+			"night":     st.IsNight,
+			"time":      st.TimeOfDay,
+			"held":      bot.ShortName(b.HeldName()),
+			"action":    act,
+			"act_by":    actBy,
+			"script":    scriptID,
 			"chat_lang": s.cfg.ChatLanguage,
 		},
 		"inv": map[string]any{
 			"free_slots": inv.FreeSlots,
 			"top":        topItems,
 		},
-		"threats":              threats,
-		"nearby_pois":          pois,
+		"threats":               threats,
+		"nearby_pois":           pois,
 		"remembered_containers": contCount,
-		"custom_reflex_rules":  customRulesCount,
-		"recent_events":        recentEvs,
+		"custom_reflex_rules":   customRulesCount,
+		"recent_events":         recentEvs,
 	}
 	if g := s.activeGoalForBot(e.name); g != nil {
 		out["active_goal"] = g

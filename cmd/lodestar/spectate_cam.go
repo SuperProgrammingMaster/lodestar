@@ -10,8 +10,8 @@ import (
 	"sync"
 	"time"
 
-	"lodestar/internal/api"
-	"lodestar/internal/bdsproc"
+	"github.com/SuperProgrammingMaster/lodestar/internal/api"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bdsproc"
 )
 
 // disconnectLine matches BDS's "Player disconnected: <name>, xuid: ..." console line.

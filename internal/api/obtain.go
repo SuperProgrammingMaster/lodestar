@@ -9,7 +9,7 @@ import (
 
 	"github.com/df-mc/dragonfly/server/block/cube"
 
-	"lodestar/internal/bot"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bot"
 )
 
 // rawItemBlockMap maps common survival item drops to the block name substring to mine for them.

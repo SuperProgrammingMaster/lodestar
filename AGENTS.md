@@ -19,6 +19,6 @@ If the person asks you to play, control the bot, or do something in the Minecraf
 
 ## B. Developing the lodestar code
 
-If the person asks you to change the code: this is a Go module (`lodestar`). The README explains the architecture and the limits; the protocol findings are in the comments next to the code that depends on them.
+If the person asks you to change the code: this is a Go module (`github.com/SuperProgrammingMaster/lodestar`). The README explains the architecture and the limits; the protocol findings are in the comments next to the code that depends on them.
 Build with `go build -o lodestar.exe ./cmd/lodestar`, test with `go test ./internal/...`.
 Do not weaken the bot's fairness checks (reach, line of sight, break times, blocked raw packets) unless the person explicitly asks.

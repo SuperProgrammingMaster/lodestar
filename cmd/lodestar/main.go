@@ -36,9 +36,9 @@ import (
 	"github.com/lactyy2/pia"
 	"github.com/pion/stun/v3"
 
-	"lodestar/internal/api"
-	"lodestar/internal/bdsproc"
-	"lodestar/internal/gateway"
+	"github.com/SuperProgrammingMaster/lodestar/internal/api"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bdsproc"
+	"github.com/SuperProgrammingMaster/lodestar/internal/gateway"
 )
 
 func main() {

@@ -16,7 +16,7 @@ import (
 	"github.com/dop251/goja"
 	"github.com/go-gl/mathgl/mgl32"
 
-	"lodestar/internal/bot"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bot"
 )
 
 // SkillMeta stores objective verification rules and reliability metrics for a saved JS script.

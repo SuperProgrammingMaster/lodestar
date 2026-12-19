@@ -1,9 +1,9 @@
 package gateway
 
 import (
-	"lodestar/internal/bdsnet"
 	"context"
 	"fmt"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bdsnet"
 	"strings"
 
 	"github.com/sandertv/gophertunnel/minecraft"

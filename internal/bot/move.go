@@ -9,7 +9,7 @@ import (
 	"github.com/go-gl/mathgl/mgl64"
 	"github.com/sandertv/gophertunnel/minecraft/protocol/packet"
 
-	"lodestar/internal/physics"
+	"github.com/SuperProgrammingMaster/lodestar/internal/physics"
 )
 
 // Control is what the bot presses every tick until it is changed.

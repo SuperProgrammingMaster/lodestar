@@ -18,7 +18,7 @@ import (
 	"github.com/sandertv/gophertunnel/minecraft/protocol"
 	"github.com/sandertv/gophertunnel/minecraft/protocol/packet"
 
-	"lodestar/internal/terrain"
+	"github.com/SuperProgrammingMaster/lodestar/internal/terrain"
 )
 
 // Observation beyond blocks and entities: biomes (from the chunk payloads), block entities (signs,

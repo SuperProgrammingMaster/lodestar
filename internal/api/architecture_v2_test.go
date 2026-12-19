@@ -11,7 +11,7 @@ import (
 	"github.com/df-mc/dragonfly/server/block/cube"
 	"github.com/go-gl/mathgl/mgl32"
 
-	"lodestar/internal/bot"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bot"
 )
 
 func newTestServerWithBot(t *testing.T, botName string) (*Server, *entry, http.Handler) {

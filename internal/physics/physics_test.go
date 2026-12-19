@@ -9,7 +9,7 @@ import (
 	"github.com/df-mc/dragonfly/server/world"
 	"github.com/go-gl/mathgl/mgl64"
 
-	"lodestar/internal/terrain"
+	"github.com/SuperProgrammingMaster/lodestar/internal/terrain"
 )
 
 // flatWorld is a test world: stone at y < 0, air above, plus extra blocks.

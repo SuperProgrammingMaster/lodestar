@@ -1,4 +1,4 @@
-module lodestar
+module github.com/SuperProgrammingMaster/lodestar
 
 go 1.26.5
 

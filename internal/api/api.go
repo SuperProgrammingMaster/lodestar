@@ -30,7 +30,7 @@ import (
 	"github.com/df-mc/dragonfly/server/block/cube"
 	"github.com/google/uuid"
 
-	"lodestar/internal/bot"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bot"
 )
 
 // Config of the API server.

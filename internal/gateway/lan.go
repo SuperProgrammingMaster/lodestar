@@ -16,7 +16,7 @@ import (
 	"github.com/sandertv/go-raknet"
 	"github.com/sandertv/gophertunnel/minecraft"
 
-	"lodestar/internal/bdsnet"
+	"github.com/SuperProgrammingMaster/lodestar/internal/bdsnet"
 )
 
 // directNetherNet is a NetherNet minecraft.Network that serves Bedrock 1.26.70+ HTTP /v1/join
